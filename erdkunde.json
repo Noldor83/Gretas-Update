@@ -2,6 +2,67 @@
   "_hinweis": "Land der Woche: neueste Ausgabe zuerst. iso = ISO-3166-Zahlencode (wie in weltkarte.json), koord = [Längengrad, Breitengrad] der Hauptstadt.",
   "laender": [
     {
+      "nr": 8,
+      "datum": "2026-12-03",
+      "name": "Indien",
+      "iso": "356",
+      "flagge": "🇮🇳",
+      "hauptstadt": "Neu-Delhi",
+      "koord": [
+        77.209,
+        28.6139
+      ],
+      "entfernung_km": 5800,
+      "einleitung": "Indien liegt in Südasien zwischen dem Himalaya-Gebirge im Norden und dem Indischen Ozean im Süden. Nachbarländer sind unter anderem Pakistan, China, Nepal und Bangladesch.",
+      "fakten": [
+        {
+          "label": "Einwohner",
+          "wert": "rund 1,46 Milliarden",
+          "hinweis": "Etwa 17-mal so viele wie in Deutschland – Indien ist das Land mit den meisten Menschen der Welt."
+        },
+        {
+          "label": "Hauptstadt",
+          "wert": "Neu-Delhi"
+        },
+        {
+          "label": "Landessprachen",
+          "wert": "Hindi und Englisch",
+          "hinweis": "Dazu kommen über 20 weitere offiziell anerkannte Sprachen."
+        },
+        {
+          "label": "Fläche",
+          "wert": "rund 3,3 Millionen km²",
+          "hinweis": "Etwa neunmal so groß wie Deutschland."
+        },
+        {
+          "label": "Währung",
+          "wert": "Indische Rupie"
+        },
+        {
+          "label": "Größte Demokratie",
+          "wert": "fast 1 Milliarde Wahlberechtigte",
+          "hinweis": "Nirgendwo auf der Welt dürfen so viele Menschen wählen."
+        }
+      ],
+      "nice": [
+        {
+          "thema": "Kultur",
+          "titel": "Lichterfest und Bollywood",
+          "text": "Das wichtigste Fest der Hindus ist Diwali, das Lichterfest: Häuser werden mit Kerzen und Lampen geschmückt, und es gibt Feuerwerk und Süßigkeiten. Außerdem werden in Indien mehr Filme gedreht als in fast jedem anderen Land – die bekanntesten kommen aus „Bollywood“ in Mumbai. Der Lieblingssport ist Cricket."
+        },
+        {
+          "thema": "Politik",
+          "titel": "Ein Premierminister seit 2014",
+          "text": "Indien wird von Premierminister Narendra Modi regiert, er ist seit 2014 im Amt. Bei der letzten großen Wahl 2024 durften fast eine Milliarde Menschen abstimmen – die Wahl dauerte sechs Wochen. Kritiker werfen Modis Regierung vor, religiöse Minderheiten wie Muslime zu benachteiligen."
+        },
+        {
+          "thema": "Herausforderung",
+          "titel": "Dicke Luft in Delhi",
+          "text": "In Neu-Delhi und anderen Städten ist die Luft besonders im Winter oft extrem verschmutzt – durch Autos, Fabriken und das Abbrennen von Feldern. Manchmal müssen deshalb sogar die Schulen schließen. Die Regierung versucht, mit Fahrverboten und anderen Regeln dagegen vorzugehen."
+        }
+      ]
+    },
+    {
       "nr": 7,
       "datum": "2026-11-26",
       "name": "Italien",

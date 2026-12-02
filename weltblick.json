@@ -1,5 +1,104 @@
 [
   {
+    "nr": 9,
+    "datum": "2026-12-03",
+    "themen": [
+      {
+        "bereich": "innen",
+        "schlagzeile": "Der Bundestag beschließt den Haushalt für 2027",
+        "text": "Am Freitag hat der Bundestag festgelegt, wie viel Geld der Staat im nächsten Jahr ausgeben darf: rund 556 Milliarden Euro – so viel wie noch nie. Davon sind etwa 123 Milliarden Euro neue Schulden. Am meisten Geld geht in Soziales wie Renten, viel Geld bekommt auch die Bundeswehr. CDU, CSU und SPD stimmten dafür, die Opposition dagegen.",
+        "wichtig": "Der Haushalt entscheidet, wofür der Staat Geld hat – zum Beispiel für Schulen, Straßen oder Sicherheit. Schulden müssen später mit Zinsen zurückgezahlt werden."
+      },
+      {
+        "bereich": "innen",
+        "schlagzeile": "Solarstrom vom Dach: Förderung bleibt",
+        "text": "Wer Solarzellen auf dem Dach hat und überschüssigen Strom ins Netz einspeist, bekommt dafür Geld – die sogenannte Einspeisevergütung. Wirtschaftsministerin Katherina Reiche wollte das für kleine Anlagen abschaffen, die SPD war dagegen. Nun haben sich Union und SPD geeinigt: Die Vergütung für kleine Anlagen bleibt, aber nur noch für fünf Jahre.",
+        "wichtig": "Viele Familien überlegen, ob sich Solarzellen auf dem Dach lohnen. Die Förderung hilft dabei, mehr Strom aus Sonnenenergie zu gewinnen."
+      },
+      {
+        "bereich": "aussen",
+        "schlagzeile": "Georgien: Zehntausende demonstrieren für Europa",
+        "text": "In Georgiens Hauptstadt Tiflis sind am Wochenende Zehntausende Menschen mit EU-Fahnen auf die Straße gegangen. Sie wollen, dass ihr Land Mitglied der Europäischen Union wird. Die Regierung hat die Gespräche darüber aber gestoppt, und ein Gericht prüft, ob fünf große Oppositionsparteien verboten werden. Die Demonstration blieb friedlich.",
+        "wichtig": "Viele Menschen in Georgien befürchten, dass ihre Regierung sich immer mehr Russland zuwendet und die Demokratie im Land schwächt."
+      }
+    ],
+    "zahl": {
+      "wert": "556 Milliarden Euro",
+      "text": "So viel Geld darf der Bund im Jahr 2027 ausgeben – so viel wie noch nie."
+    },
+    "wort": {
+      "begriff": "Haushalt",
+      "erklaerung": "Der Haushalt ist der Plan, wie viel Geld der Staat in einem Jahr einnimmt und wofür er es ausgibt. Ähnlich wie eine Familie planen muss, wie viel Geld für Miete, Essen und Urlaub bleibt. Der Bundestag muss den Haushalt jedes Jahr beschließen."
+    },
+    "frage": "Wenn du über das Geld des Staates entscheiden dürftest: Wofür würdest du mehr ausgeben – und wo würdest du sparen?",
+    "quellen": [
+      {
+        "titel": "Deutscher Bundestag: Haushaltsgesetz 2027 beschlossen",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350"
+      },
+      {
+        "titel": "ZDFheute: Bundeshaushalt 2027 – Verteilung der Gelder",
+        "url": "https://www.zdfheute.de/politik/deutschland/bundeshaushalt-2027-ausgaben-uebersicht-100.html"
+      },
+      {
+        "titel": "t-online: Netzpaket und EEG-Novelle – Einspeisevergütung bleibt doch",
+        "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101553574/netzpaket-und-eeg-novelle-einspeiseverguetung-bleibt-doch-mit-einem-haken.html"
+      },
+      {
+        "titel": "ZDFheute: Georgien – Zehntausende demonstrieren für den EU-Beitritt",
+        "url": "https://zdfheute.de/politik/ausland/georgien-eu-beitritt-proteste-tiflis-opposition-100.html"
+      }
+    ],
+    "quiz": [
+      {
+        "typ": "mc",
+        "frage": "Wer beschließt in Deutschland den Haushalt des Bundes?",
+        "optionen": [
+          "Der Bundespräsident",
+          "Der Bundestag",
+          "Die Bundesländer"
+        ],
+        "richtig": 1,
+        "erklaerung": "Der Bundestag hat den Haushalt für 2027 am Freitag beschlossen."
+      },
+      {
+        "typ": "mc",
+        "frage": "Was ist die Einspeisevergütung?",
+        "optionen": [
+          "Geld für Solarstrom, der ins Stromnetz fließt",
+          "Eine Strafe für zu viel Stromverbrauch",
+          "Ein Zuschuss für neue Kühlschränke"
+        ],
+        "richtig": 0,
+        "erklaerung": "Wer überschüssigen Strom aus seinen Solarzellen ins Netz einspeist, bekommt dafür Geld."
+      },
+      {
+        "typ": "mc",
+        "frage": "Wofür demonstrieren die Menschen in Georgien?",
+        "optionen": [
+          "Für einen Beitritt zu Russland",
+          "Für längere Ferien",
+          "Für einen Beitritt zur EU"
+        ],
+        "richtig": 2,
+        "erklaerung": "Zehntausende wollen, dass Georgien Mitglied der Europäischen Union wird."
+      },
+      {
+        "typ": "wf",
+        "frage": "Der Bund kann 2027 alle Ausgaben ohne neue Schulden bezahlen.",
+        "richtig": false,
+        "erklaerung": "Etwa 123 Milliarden Euro des Haushalts sind neue Schulden."
+      },
+      {
+        "typ": "schaetzen",
+        "frage": "Wie viele Milliarden Euro darf der Bund 2027 ausgeben?",
+        "einheit": "Milliarden Euro",
+        "richtig": 556,
+        "erklaerung": "Es sind rund 556 Milliarden Euro – so viel wie noch nie."
+      }
+    ]
+  },
+  {
     "nr": 8,
     "datum": "2026-11-26",
     "themen": [
