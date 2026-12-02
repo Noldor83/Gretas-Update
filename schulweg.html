@@ -26,9 +26,11 @@ html,body{margin:0;height:100%;background:#1d2140;overflow:hidden;touch-action:n
 body.touch.playing #touch{display:flex}
 body.ride .pad button[data-k=attack]{visibility:hidden}
 body.ride .pad.left button[data-k=left],body.ride .pad.left button[data-k=right]{display:none}
-body.ride .pad.left button[data-k=jump]{width:112px;height:112px;font-size:17px}
 body.ride .pad.right .col{transform:none}
-body.ride .pad.right button[data-k=down]{width:96px;height:96px;font-size:16px}
+body.ride .pad.left button[data-k=jump],body.ride .pad.right button[data-k=down]{position:fixed;top:56px;bottom:0;width:50vw;height:auto;border-radius:0;border:0;background:rgba(30,36,80,.10);font-size:20px;color:rgba(255,255,255,.75);text-shadow:0 1px 3px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
+body.ride .pad.left button[data-k=jump]{left:0;border-right:2px dashed rgba(255,255,255,.35)}
+body.ride .pad.right button[data-k=down]{right:0}
+body.ride .pad button.on{background:rgba(255,210,90,.28)}
 .pad{display:flex;gap:10px;align-items:center;pointer-events:auto}
 .pad button{width:66px;height:66px;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:rgba(30,36,80,.45);color:#fff;font:bold 14px 'Trebuchet MS',sans-serif;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;padding:0}
 .pad button.on{background:rgba(255,210,90,.5)}
@@ -339,7 +341,7 @@ function drawMilow(x,t,bark){ const y=GY-14; const wag=Math.sin(t*14)>0?1:0; R(x
 /* ================= Eingabe ================= */
 const input={left:false,right:false,down:false,jump:false,attack:false,jumpPressed:false,attackPressed:false};
 const KEYMAP={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowDown:'down',KeyS:'down',Space:'jump',ArrowUp:'jump',KeyW:'jump',KeyX:'attack',KeyJ:'attack',KeyK:'attack'};
-function press(k,on){ if(on&&!input[k]){ if(k==='jump') input.jumpPressed=true; if(k==='attack') input.attackPressed=true; } input[k]=on; }
+function press(k,on){ if(on&&!input[k]){ if(k==='jump') input.jumpPressed=true; if(k==='down') input.downPressed=true; if(k==='attack') input.attackPressed=true; } input[k]=on; }
 function releaseAll(){ for(const k of ['left','right','down','jump','attack']) input[k]=false; input.jumpPressed=false; input.attackPressed=false; tMap.clear(); for(const b of padBtns) b.classList.remove('on'); }
 addEventListener('keydown',e=>{ if((game.state==='intro'||game.state==='bus'||game.state==='klasse')&&(e.code==='Enter'||e.code==='Space')){ e.preventDefault(); if(!e.repeat){ if(game.state==='intro') introTap(); else if(game.state==='bus') busTap(); else klasseTap(); } return; } const k=KEYMAP[e.code]; if(k){ e.preventDefault(); if(!e.repeat) press(k,true); } else if(e.code==='KeyP'||e.code==='Escape') togglePause(); else if(e.code==='KeyM') toggleMute(); else if(e.code==='Enter'){ const b=document.querySelector('#card button.main'); if(b) b.click(); } });
 addEventListener('keyup',e=>{ const k=KEYMAP[e.code]; if(k){ e.preventDefault(); press(k,false); } });
@@ -355,7 +357,7 @@ function syncPads(){ const want=new Set(); for(const b of tMap.values()) if(b) w
 function padActive(){ return game.state==='play'; }
 function onTouch(e){ if(!padActive()){ if(tMap.size){ tMap.clear(); syncPads(); } return; } let used=false;
   for(const t of e.changedTouches){
-    if(e.type==='touchstart'){ const b=btnAt(t.clientX,t.clientY); if(!b) continue; tMap.set(t.identifier,b); used=true; if(b.classList.contains('on')){ if(b.dataset.k==='jump') input.jumpPressed=true; if(b.dataset.k==='attack') input.attackPressed=true; } }
+    if(e.type==='touchstart'){ const b=btnAt(t.clientX,t.clientY); if(!b) continue; tMap.set(t.identifier,b); used=true; if(b.classList.contains('on')){ if(b.dataset.k==='jump') input.jumpPressed=true; if(b.dataset.k==='down') input.downPressed=true; if(b.dataset.k==='attack') input.attackPressed=true; } }
     else if(e.type==='touchmove'){ if(!tMap.has(t.identifier)) continue; const b=btnAt(t.clientX,t.clientY); if(b) tMap.set(t.identifier,b); used=true; }
     else if(tMap.has(t.identifier)){ tMap.delete(t.identifier); used=true; } }
   if(e.type==='touchend'||e.type==='touchcancel'){ const live=new Set([...e.touches].map(t=>t.identifier)); for(const id of [...tMap.keys()]) if(!live.has(id)){ tMap.delete(id); used=true; } }
@@ -703,9 +705,9 @@ function rideHurt(){ const P=W.P; if(P.inv>0||W.end) return; P.hearts--; P.inv=1
 function updRide(dt,jp){ const P=W.P; if(P.inv>0) P.inv-=dt; if(P.slow>0) P.slow-=dt; P.anim+=dt;
   if(W.end){ updRideEnd(dt); return; }
   const tgt=P.slow>0?70:RIDE.speed; P.spd+=(tgt-P.spd)*Math.min(1,dt*4); P.x+=P.spd*dt;
-  const dn=input.down&&P.onGround; P.duck=dn;
-  P.jumpBuf=jp?0.2:P.jumpBuf-dt; P.coyote=P.onGround?0.12:P.coyote-dt; if(P.onGround){ P.jumped=false; P.airJumps=1; }
-  if(P.jumpBuf>0&&P.coyote>0){ P.jumped=true; P.jumpT=0.2; P.vy=-320; P.jumpBuf=0; P.coyote=0; P.onGround=false; P.duck=false; sfx.jump(); }
+  if(input.down||input.downPressed){ P.duckT=0.45; input.downPressed=false; } else if(P.duckT>0) P.duckT-=dt; const dn=(input.down||P.duckT>0)&&P.onGround; P.duck=dn;
+  P.jumpBuf=jp?0.25:P.jumpBuf-dt; P.coyote=P.onGround?0.12:P.coyote-dt; if(P.onGround){ P.jumped=false; P.airJumps=1; }
+  if(P.jumpBuf>0&&P.coyote>0){ P.duckT=0; P.jumped=true; P.jumpT=0.2; P.vy=-320; P.jumpBuf=0; P.coyote=0; P.onGround=false; P.duck=false; sfx.jump(); }
   else if(jp&&P.coyote<=0&&P.airJumps>0){ P.vy=Math.min(Math.min(P.vy,0)*0.35-290,-300); P.jumpT=0.2; P.airJumps--; P.jumpBuf=0; sfx.jump2(); burst(P.x+10,P.y+P.h,8,['#fff','#ffd0e0'],50,10); }
   if(P.jumpT>0) P.jumpT-=dt; if(!input.jump&&!(P.jumpT>0)&&P.vy<-150&&!P.boost) P.vy=-150; if(P.vy>=0) P.boost=false;
   P.vy=Math.min(P.vy+900*dt,420); P.y+=P.vy*dt; const was=P.onGround; P.onGround=false; if(P.y+P.h>=GY){ P.y=GY-P.h; P.vy=0; P.onGround=true; if(!was) sfx.land(); }
