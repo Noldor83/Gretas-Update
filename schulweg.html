@@ -28,8 +28,8 @@ body.ride .pad button[data-k=attack]{visibility:hidden}
 body.ride .pad.left button[data-k=left],body.ride .pad.left button[data-k=right]{display:none}
 body.ride .pad.right .col{transform:none}
 body.ride .pad.left button[data-k=jump],body.ride .pad.right button[data-k=down]{position:fixed;top:56px;bottom:0;width:50vw;height:auto;border-radius:0;border:0;background:rgba(30,36,80,.10);font-size:20px;color:rgba(255,255,255,.75);text-shadow:0 1px 3px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
-body.ride .pad.left button[data-k=jump]{left:0;border-right:2px dashed rgba(255,255,255,.35)}
-body.ride .pad.right button[data-k=down]{right:0}
+body.ride .pad.left button[data-k=jump]{right:0}
+body.ride .pad.right button[data-k=down]{left:0;border-right:2px dashed rgba(255,255,255,.35)}
 body.ride .pad button.on{background:rgba(255,210,90,.28)}
 .pad{display:flex;gap:10px;align-items:center;pointer-events:auto}
 .pad button{width:66px;height:66px;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:rgba(30,36,80,.45);color:#fff;font:bold 14px 'Trebuchet MS',sans-serif;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;padding:0}
@@ -352,7 +352,7 @@ const isTouch=('ontouchstart' in window)||(window.matchMedia&&matchMedia('(point
 if(isTouch) document.body.classList.add('touch');
 // Touch: jeder Finger wird dem nächstgelegenen Knopf zugeordnet, auch beim Gleiten; Trefferfläche ca. 1,45-fach.
 const padBtns=[...document.querySelectorAll('.pad button')]; const tMap=new Map();
-function btnAt(x,y){ if(document.body.classList.contains('ride')){ if(y<56) return null; return document.querySelector('.pad button[data-k='+(x<innerWidth/2?'jump':'down')+']'); } let best=null, bd=1e9; for(const b of padBtns){ const r=b.getBoundingClientRect(); if(!r.width||getComputedStyle(b).visibility==='hidden') continue; let d=Math.hypot(x-(r.left+r.width/2),y-(r.top+r.height/2))/(r.width/2); if(b.dataset.k==='jump') d/=1.2; if(d<bd){ bd=d; best=b; } } return bd<=1.5?best:null; }
+function btnAt(x,y){ if(document.body.classList.contains('ride')){ if(y<56) return null; return document.querySelector('.pad button[data-k='+(x<innerWidth/2?'down':'jump')+']'); } let best=null, bd=1e9; for(const b of padBtns){ const r=b.getBoundingClientRect(); if(!r.width||getComputedStyle(b).visibility==='hidden') continue; let d=Math.hypot(x-(r.left+r.width/2),y-(r.top+r.height/2))/(r.width/2); if(b.dataset.k==='jump') d/=1.2; if(d<bd){ bd=d; best=b; } } return bd<=1.5?best:null; }
 function syncPads(){ const want=new Set(); for(const b of tMap.values()) if(b) want.add(b); for(const b of padBtns){ const on=want.has(b); if(on!==b.classList.contains('on')){ b.classList.toggle('on',on); press(b.dataset.k,on); } } }
 function padActive(){ return game.state==='play'; }
 function onTouch(e){ if(!padActive()){ if(tMap.size){ tMap.clear(); syncPads(); } return; } let used=false;
@@ -699,7 +699,7 @@ function buildRide(fresh){ placeJump(true); const keep=W&&W.P&&!fresh?{h:W.P.hea
   W={mode:'ride',P:{x:2*TS,y:GY-34,w:20,h:34,vy:0,onGround:true,hearts:keep.h,inv:0,duck:false,slow:0,airJumps:1,jumped:false,jumpT:0,jumpBuf:0,coyote:0,anim:0,spd:RIDE.speed},obs:sp.O,candies:sp.C,particles:[],items:[],enemies:[],shots:[],end:null,bus:null};
   game.mode='ride'; game.cp={x:2*TS}; game.arena=false; bossBar(false); bossRed=0; cam.x=0; if(fresh){ game.wallet=0; game.hits=0; game.bonus=0; game.time=0; game.clock=TARGET*MIN_SEC; game.t1=null; game.timers=[]; }
   game.totalR=W.candies.length; game.total=(game.total1||0)+W.candies.length; game.target=30; document.body.classList.add('ride'); }
-function startRide(fresh){ buildRide(fresh); hideScreen(); bubbles.length=0; hudKey=''; game.state='play'; releaseAll(); chip.stop(); if(!sfx.isMuted()) chip.start('rad'); showToast('2. Viertel','Mit dem Rad zur Haltestelle · '+clockStr()+' Uhr'); if(isTouch) later(2.6,()=>showToast('Links tippen: Springen','Rechts tippen: Ducken')); }
+function startRide(fresh){ buildRide(fresh); hideScreen(); bubbles.length=0; hudKey=''; game.state='play'; releaseAll(); chip.stop(); if(!sfx.isMuted()) chip.start('rad'); showToast('2. Viertel','Mit dem Rad zur Haltestelle · '+clockStr()+' Uhr'); if(isTouch) later(2.6,()=>showToast('Rechts tippen: Springen','Links tippen: Ducken')); }
 function rideBox(P){ const top=P.duck?22:34; return {x:P.x+3,y:P.y+P.h-top,w:15,h:top}; }
 function rideHurt(){ const P=W.P; if(P.inv>0||W.end) return; P.hearts--; P.inv=1.4; P.slow=0.6; sfx.hurt(); burst(P.x+10,P.y+10,8,['#ff5a78','#fff'],60); shake=0.15; if(P.hearts<=0) faint(); }
 function updRide(dt,jp){ const P=W.P; if(P.inv>0) P.inv-=dt; if(P.slow>0) P.slow-=dt; P.anim+=dt;
