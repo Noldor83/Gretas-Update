@@ -1,5 +1,104 @@
 [
   {
+    "nr": 10,
+    "datum": "2026-12-10",
+    "themen": [
+      {
+        "bereich": "innen",
+        "schlagzeile": "Sachsen-Anhalt: Zum ersten Mal ein AfD-Ministerpräsident",
+        "text": "Am Dienstag hat der Landtag in Magdeburg Ulrich Siegmund von der AfD zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Er bekam im zweiten Wahlgang 44 von 83 Stimmen. Die AfD hat nur 39 Abgeordnete – einige aus anderen Parteien müssen also in der geheimen Wahl für ihn gestimmt haben. Wer das war, ist unklar. Vor dem Landtag protestierten rund 2.000 Menschen.",
+        "wichtig": "Es ist das erste Mal, dass ein Politiker der AfD ein Bundesland regiert. Der Verfassungsschutz stuft die AfD in Sachsen-Anhalt als gesichert rechtsextremistisch ein. Viele Politiker anderer Parteien sind deshalb besorgt, die AfD selbst spricht von einem historischen Tag."
+      },
+      {
+        "bereich": "innen",
+        "schlagzeile": "Ford baut in Köln bald keine Autos mehr",
+        "text": "Der Autohersteller Ford hat angekündigt, dass im Kölner Werk ab Juni 2028 keine Autos mehr gebaut werden. Rund 2.300 Arbeitsplätze fallen weg. Ford sagt, es würden in Europa zu wenige Elektroautos gekauft und Autos aus China seien viel günstiger. Ersatzteile sollen in Köln aber weiter hergestellt werden.",
+        "wichtig": "Ford baut seit fast 100 Jahren Autos in Köln. Für viele Familien in Nordrhein-Westfalen geht es um ihre Arbeit. Die Nachricht zeigt auch, wie schwer es die deutsche Autoindustrie gerade hat."
+      },
+      {
+        "bereich": "aussen",
+        "schlagzeile": "Estland macht die Grenze zu Russland dicht",
+        "text": "Estland hat seine letzten drei Grenzübergänge zu Russland geschlossen – erst einmal für sechs Monate. Der Grund: Die estnische Regierung sagt, der russische Geheimdienst habe einen Brandanschlag auf eine Fabrik geplant. Besonders betroffen ist die Grenzstadt Narva, wo fast alle Menschen Russisch sprechen. Viele können ihre Verwandten auf der anderen Seite jetzt nicht mehr besuchen.",
+        "wichtig": "Estland gehört zur EU und zur NATO. Die Schließung zeigt, wie angespannt das Verhältnis zwischen Russland und seinen Nachbarländern ist."
+      }
+    ],
+    "zahl": {
+      "wert": "2.300",
+      "text": "So viele Arbeitsplätze fallen weg, wenn Ford 2028 die Autoproduktion in Köln beendet."
+    },
+    "wort": {
+      "begriff": "Ministerpräsident",
+      "erklaerung": "Der Ministerpräsident ist der Chef der Regierung eines Bundeslandes – so ähnlich wie der Bundeskanzler für ganz Deutschland. Er wird nicht direkt vom Volk gewählt, sondern von den Abgeordneten im Landtag. Dafür braucht er mehr als die Hälfte der Stimmen."
+    },
+    "frage": "Warum ist es wichtig, dass eine Wahl geheim ist – auch wenn man dann nicht weiß, wer wie abgestimmt hat?",
+    "quellen": [
+      {
+        "titel": "ZDFheute: Ulrich Siegmund zum Ministerpräsidenten gewählt",
+        "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+      },
+      {
+        "titel": "logo!: Sendung vom 8. Dezember 2026",
+        "url": "https://www.logo.de/logo-vom-dienstag-8-dezember-2026-102.html"
+      },
+      {
+        "titel": "ZDFheute: Ford beendet Fahrzeugproduktion in Köln bis Mitte 2028",
+        "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
+      },
+      {
+        "titel": "ZDFheute: Estlands Grenzschließung – droht eine Eskalation mit Russland?",
+        "url": "https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html"
+      }
+    ],
+    "quiz": [
+      {
+        "typ": "mc",
+        "frage": "Wer wählt in einem Bundesland den Ministerpräsidenten?",
+        "optionen": [
+          "Alle Bürger direkt",
+          "Der Bundestag",
+          "Die Abgeordneten im Landtag"
+        ],
+        "richtig": 2,
+        "erklaerung": "Der Ministerpräsident wird von den Abgeordneten im Landtag gewählt – in Sachsen-Anhalt in Magdeburg."
+      },
+      {
+        "typ": "mc",
+        "frage": "Welchen Grund nennt Ford für das Ende der Autoproduktion in Köln?",
+        "optionen": [
+          "Es werden zu wenige Elektroautos gekauft",
+          "Das Werk ist abgebrannt",
+          "Köln will keine Fabriken mehr"
+        ],
+        "richtig": 0,
+        "erklaerung": "Ford sagt, die Nachfrage nach Elektroautos sei zu gering und Autos aus China seien deutlich günstiger."
+      },
+      {
+        "typ": "mc",
+        "frage": "Welches Land hat seine Grenze zu Russland geschlossen?",
+        "optionen": [
+          "Polen",
+          "Estland",
+          "Finnland"
+        ],
+        "richtig": 1,
+        "erklaerung": "Estland hat seine letzten drei Grenzübergänge zu Russland geschlossen, zunächst für sechs Monate."
+      },
+      {
+        "typ": "wf",
+        "frage": "Die AfD hat im Landtag von Sachsen-Anhalt allein die Mehrheit der Stimmen.",
+        "richtig": false,
+        "erklaerung": "Die AfD hat 39 von 83 Abgeordneten. Siegmund bekam 44 Stimmen – also auch Stimmen von Abgeordneten anderer Parteien."
+      },
+      {
+        "typ": "schaetzen",
+        "frage": "Wie viele Arbeitsplätze fallen bei Ford in Köln weg?",
+        "einheit": "Arbeitsplätze",
+        "richtig": 2300,
+        "erklaerung": "Rund 2.300 Arbeitsplätze fallen weg, wenn die Autoproduktion im Juni 2028 endet."
+      }
+    ]
+  },
+  {
     "nr": 9,
     "datum": "2026-12-03",
     "themen": [

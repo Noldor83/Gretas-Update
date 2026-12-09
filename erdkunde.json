@@ -2,6 +2,67 @@
   "_hinweis": "Land der Woche: neueste Ausgabe zuerst. iso = ISO-3166-Zahlencode (wie in weltkarte.json), koord = [Längengrad, Breitengrad] der Hauptstadt.",
   "laender": [
     {
+      "nr": 9,
+      "datum": "2026-12-10",
+      "name": "Kenia",
+      "iso": "404",
+      "flagge": "🇰🇪",
+      "hauptstadt": "Nairobi",
+      "koord": [
+        36.8219,
+        -1.2921
+      ],
+      "entfernung_km": 6400,
+      "einleitung": "Kenia liegt in Ostafrika am Indischen Ozean. Mitten durch das Land verläuft der Äquator. Nachbarländer sind unter anderem Äthiopien, Somalia, Tansania und Uganda.",
+      "fakten": [
+        {
+          "label": "Einwohner",
+          "wert": "rund 57 Millionen",
+          "hinweis": "Etwa zwei Drittel so viele wie in Deutschland – aber die meisten Menschen sind sehr jung."
+        },
+        {
+          "label": "Hauptstadt",
+          "wert": "Nairobi"
+        },
+        {
+          "label": "Landessprachen",
+          "wert": "Swahili und Englisch",
+          "hinweis": "Dazu kommen viele weitere Sprachen der einzelnen Volksgruppen."
+        },
+        {
+          "label": "Fläche",
+          "wert": "rund 580.000 km²",
+          "hinweis": "Etwa 1,6-mal so groß wie Deutschland."
+        },
+        {
+          "label": "Währung",
+          "wert": "Kenia-Schilling"
+        },
+        {
+          "label": "Höchster Berg",
+          "wert": "Mount Kenya, 5.199 m",
+          "hinweis": "Der zweithöchste Berg Afrikas – obwohl er fast am Äquator liegt, hat er Gletscher."
+        }
+      ],
+      "nice": [
+        {
+          "thema": "Kultur",
+          "titel": "Safari und Weltrekord-Läufer",
+          "text": "In Kenias Nationalparks wie der Masai Mara leben Löwen, Elefanten, Giraffen und Zebras – jedes Jahr kommen Touristen aus aller Welt zur Safari. Berühmt ist Kenia auch für seine Langstreckenläufer: Viele Marathon-Weltrekorde und Olympiasiege gingen an Läufer aus Kenia. Bekannt ist auch das Volk der Massai mit seinem roten Gewand."
+        },
+        {
+          "thema": "Politik",
+          "titel": "Ein Präsident und viele junge Kritiker",
+          "text": "Kenia ist eine Republik, Präsident ist seit 2022 William Ruto. 2024 gingen vor allem junge Menschen gegen geplante Steuererhöhungen auf die Straße und organisierten sich über soziale Netzwerke. Im Jahr 2027 wird in Kenia wieder ein Präsident gewählt."
+        },
+        {
+          "thema": "Herausforderung",
+          "titel": "Dürre und Klimawandel",
+          "text": "Im Norden Kenias regnet es immer wieder viel zu wenig. Dann vertrocknen die Weiden, Tiere sterben, und viele Familien haben nicht genug zu essen. Fachleute sagen, dass der Klimawandel solche Dürren häufiger macht. Kenia setzt deshalb stark auf saubere Energie, zum Beispiel aus Erdwärme."
+        }
+      ]
+    },
+    {
       "nr": 8,
       "datum": "2026-12-03",
       "name": "Indien",
