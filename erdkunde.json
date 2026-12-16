@@ -2,6 +2,67 @@
   "_hinweis": "Land der Woche: neueste Ausgabe zuerst. iso = ISO-3166-Zahlencode (wie in weltkarte.json), koord = [Längengrad, Breitengrad] der Hauptstadt.",
   "laender": [
     {
+      "nr": 10,
+      "datum": "2026-12-17",
+      "name": "Norwegen",
+      "iso": "578",
+      "flagge": "🇳🇴",
+      "hauptstadt": "Oslo",
+      "koord": [
+        10.7522,
+        59.9139
+      ],
+      "entfernung_km": 800,
+      "einleitung": "Norwegen liegt im Norden Europas auf der Skandinavischen Halbinsel. Das Land ist lang und schmal und hat eine sehr zerklüftete Küste am Atlantik. Nachbarländer sind Schweden, Finnland und Russland.",
+      "fakten": [
+        {
+          "label": "Einwohner",
+          "wert": "rund 5,6 Millionen",
+          "hinweis": "Weniger als im Bundesland Hessen – aber auf einer Fläche, die größer ist als ganz Deutschland."
+        },
+        {
+          "label": "Hauptstadt",
+          "wert": "Oslo"
+        },
+        {
+          "label": "Landessprachen",
+          "wert": "Norwegisch und Samisch",
+          "hinweis": "Norwegisch gibt es sogar in zwei offiziellen Schreibweisen."
+        },
+        {
+          "label": "Fläche",
+          "wert": "rund 385.000 km²",
+          "hinweis": "Etwas größer als Deutschland – mitgerechnet sind Inseln wie Spitzbergen."
+        },
+        {
+          "label": "Währung",
+          "wert": "Norwegische Krone"
+        },
+        {
+          "label": "Mitternachtssonne",
+          "wert": "im Sommer Tag und Nacht hell",
+          "hinweis": "Im hohen Norden geht die Sonne im Sommer wochenlang nicht unter – im Winter dafür gar nicht auf."
+        }
+      ],
+      "nice": [
+        {
+          "thema": "Kultur",
+          "titel": "Fjorde, Polarlichter und Wintersport",
+          "text": "Norwegen ist berühmt für seine Fjorde – tiefe, schmale Meeresarme zwischen steilen Bergen. Im Winter leuchten im Norden oft grüne Polarlichter am Himmel. Skifahren gehört für viele Norweger dazu: Kein anderes Land hat bei Olympischen Winterspielen so viele Medaillen gewonnen."
+        },
+        {
+          "thema": "Politik",
+          "titel": "Ein neuer König",
+          "text": "Norwegen ist eine Monarchie mit einem gewählten Parlament. Regierungschef ist Ministerpräsident Jonas Gahr Støre. 2026 starb König Harald V. mit 89 Jahren, sein Sohn Haakon ist jetzt König. Norwegen gehört zur NATO, aber nicht zur Europäischen Union – das haben die Menschen in zwei Volksabstimmungen abgelehnt."
+        },
+        {
+          "thema": "Herausforderung",
+          "titel": "Reich durch Öl – und das Klima?",
+          "text": "Norwegen ist durch Öl und Gas aus der Nordsee sehr reich geworden. Das Geld steckt in einem riesigen Staatsfonds, der für spätere Generationen gedacht ist. Gleichzeitig fahren in Norwegen so viele Elektroautos wie fast nirgends sonst. Die große Frage ist, wie lange das Land noch Öl fördern soll, obwohl es dem Klima schadet."
+        }
+      ]
+    },
+    {
       "nr": 9,
       "datum": "2026-12-10",
       "name": "Kenia",

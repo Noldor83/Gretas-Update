@@ -1,5 +1,104 @@
 [
   {
+    "nr": 11,
+    "datum": "2026-12-17",
+    "themen": [
+      {
+        "bereich": "innen",
+        "schlagzeile": "Organspende: Wer nicht Nein sagt, kann Spender werden",
+        "text": "Der Bundestag hat eine wichtige Regel zur Organspende geändert. Bisher durfte man nach dem Tod nur Organe wie Herz, Niere oder Leber spenden, wenn man vorher ausdrücklich Ja gesagt hatte. Künftig gilt die Widerspruchslösung: Jeder Erwachsene kommt als Spender infrage – außer er hat zu Lebzeiten Nein gesagt, zum Beispiel in einem Online-Register. 354 Abgeordnete stimmten dafür, 212 dagegen. Die neue Regel soll ab 2030 gelten.",
+        "wichtig": "In Deutschland warten viele Tausend schwer kranke Menschen auf ein Spenderorgan, oft jahrelang. Die neue Regel soll dafür sorgen, dass mehr Organe gespendet werden. Kritiker finden, dass Schweigen nicht als Zustimmung gelten sollte."
+      },
+      {
+        "bereich": "innen",
+        "schlagzeile": "Neue Regeln an der Tankstelle",
+        "text": "Seit April dürfen Tankstellen ihre Preise nur einmal am Tag erhöhen – um 12 Uhr mittags. Diese Regel soll ab 1. Januar wieder wegfallen, weil die Preise dadurch nicht günstiger wurden. Stattdessen hat der Bundestag einen Spritpreisdeckel beschlossen: Die Regierung kann einen Höchstpreis für Benzin und Diesel festlegen. Anlass ist, dass Ende Dezember der Tankrabatt ausläuft, der den Liter um fast 17 Cent billiger gemacht hat. Der Bundesrat muss noch zustimmen.",
+        "wichtig": "Viele Familien brauchen das Auto für den Weg zur Arbeit oder zur Schule. Wenn Benzin teurer wird, bleibt weniger Geld für andere Dinge. Ob der Deckel wirklich hilft, ist aber umstritten."
+      },
+      {
+        "bereich": "aussen",
+        "schlagzeile": "G20-Gipfel in Miami",
+        "text": "In Miami in den USA haben sich die Chefs der 20 wichtigsten Wirtschaftsmächte der Welt getroffen – darunter US-Präsident Donald Trump, Chinas Staatschef Xi Jinping und Bundeskanzler Friedrich Merz. Gastgeber Trump schloss mehrere Handelsabkommen ab. In der gemeinsamen Abschlusserklärung stehen aber keine Sätze zum Klimawandel und zum Krieg in der Ukraine – darauf konnten sich die Länder nicht einigen.",
+        "wichtig": "Bei den G20-Treffen sprechen Länder miteinander, die zusammen den größten Teil der Weltwirtschaft ausmachen. Wenn sie sich bei großen Fragen wie dem Klima nicht einigen, ist es schwerer, gemeinsame Lösungen zu finden."
+      }
+    ],
+    "zahl": {
+      "wert": "354",
+      "text": "So viele Abgeordnete im Bundestag stimmten für die neue Regel zur Organspende."
+    },
+    "wort": {
+      "begriff": "Widerspruchslösung",
+      "erklaerung": "Bei der Widerspruchslösung gilt jemand automatisch als einverstanden, solange er nicht ausdrücklich Nein sagt – also widerspricht. Bei der Organspende heißt das: Wer nach seinem Tod keine Organe spenden möchte, muss das vorher festhalten, zum Beispiel in einem Register."
+    },
+    "frage": "Findest du es richtig, dass man bei der Organspende künftig aktiv Nein sagen muss, wenn man nicht spenden will? Warum?",
+    "quellen": [
+      {
+        "titel": "mitmischen.de: Die Widerspruchslösung ist beschlossen",
+        "url": "https://www.mitmischen.de/parlament/gesundheit/die-widerspruchsloesung-ist-beschlossen"
+      },
+      {
+        "titel": "Ärzteblatt: Bundestag stimmt für Widerspruchslösung",
+        "url": "https://www.aerzteblatt.de/news/organspende-bundestag-stimmt-fur-widerspruchslosung-f54dae70-63aa-4937-9611-a583e6958f65"
+      },
+      {
+        "titel": "ARIVA/dpa: Bundestag beschließt Spritpreisdeckel",
+        "url": "https://www.ariva.de/news/roundup-bundestag-beschliesst-spritpreisdeckel-12238552"
+      },
+      {
+        "titel": "ZDFheute: G20-Treffen in Miami – der wohl ehrlichste Gipfel",
+        "url": "https://zdfheute.de/politik/ausland/analyse-g20-gipfel-miami-trump-100.html"
+      }
+    ],
+    "quiz": [
+      {
+        "typ": "mc",
+        "frage": "Was bedeutet die neue Widerspruchslösung bei der Organspende?",
+        "optionen": [
+          "Man muss vorher Ja sagen, um zu spenden",
+          "Man kommt als Spender infrage, wenn man nicht Nein gesagt hat",
+          "Organspenden werden ganz verboten"
+        ],
+        "richtig": 1,
+        "erklaerung": "Künftig kommt jeder Erwachsene als Spender infrage, der zu Lebzeiten nicht widersprochen hat."
+      },
+      {
+        "typ": "mc",
+        "frage": "Welche Regel an Tankstellen soll ab 1. Januar wegfallen?",
+        "optionen": [
+          "Preise dürfen nur um 12 Uhr erhöht werden",
+          "Tankstellen müssen nachts schließen",
+          "Man darf nur 20 Liter tanken"
+        ],
+        "richtig": 0,
+        "erklaerung": "Die 12-Uhr-Regel hat die Preise nicht gesenkt und soll deshalb wieder abgeschafft werden."
+      },
+      {
+        "typ": "mc",
+        "frage": "In welcher Stadt fand der G20-Gipfel statt?",
+        "optionen": [
+          "Berlin",
+          "Peking",
+          "Miami"
+        ],
+        "richtig": 2,
+        "erklaerung": "Gastgeber war US-Präsident Trump, der Gipfel fand in Miami in Florida statt."
+      },
+      {
+        "typ": "wf",
+        "frage": "Die neue Organspende-Regel gilt schon ab Januar 2027.",
+        "richtig": false,
+        "erklaerung": "Die neue Regel soll erst ab 2030 gelten – vorher sollen alle Menschen gut informiert werden."
+      },
+      {
+        "typ": "schaetzen",
+        "frage": "Wie viele Abgeordnete stimmten für die Widerspruchslösung?",
+        "einheit": "Abgeordnete",
+        "richtig": 354,
+        "erklaerung": "354 Abgeordnete stimmten dafür, 212 dagegen und 14 enthielten sich."
+      }
+    ]
+  },
+  {
     "nr": 10,
     "datum": "2026-12-10",
     "themen": [
