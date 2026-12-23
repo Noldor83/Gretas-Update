@@ -1,5 +1,104 @@
 [
   {
+    "nr": 12,
+    "datum": "2026-12-24",
+    "themen": [
+      {
+        "bereich": "innen",
+        "schlagzeile": "Bundesrat: Prüfung eines möglichen AfD-Verbots",
+        "text": "Der Bundesrat – dort sitzen die Vertreter aller 16 Bundesländer – hat beschlossen, dass Bund und Länder gemeinsam prüfen sollen, ob die AfD verboten werden könnte. Zwölf Länder stimmten dafür, Bayern und Sachsen-Anhalt dagegen, Hessen und Sachsen enthielten sich. Eine Arbeitsgruppe soll bis November 2027 Ergebnisse vorlegen. Ein Verbot ist damit noch nicht beantragt.",
+        "wichtig": "In Deutschland kann nur das Bundesverfassungsgericht eine Partei verbieten – und nur, wenn sie die Demokratie abschaffen will. Die Befürworter wollen das genau prüfen lassen. Die AfD sagt, man wolle einen politischen Gegner ausschalten."
+      },
+      {
+        "bereich": "innen",
+        "schlagzeile": "Steuer auf süße Getränke – günstigerer Strom",
+        "text": "Der Bundesrat hat auch neuen Steuerregeln zugestimmt. Ab 2028 wird auf Getränke mit viel Zucker, zum Beispiel Cola oder Limo, eine Zuckersteuer fällig: je nach Zuckermenge 25, 30 oder 35 Cent pro Liter. Säfte ohne zugesetzten Zucker und Milch sind ausgenommen. Gleichzeitig wird Strom ab 1. Januar 2027 günstiger, weil die Stromsteuer fast ganz wegfällt.",
+        "wichtig": "Zu viel Zucker kann krank machen, zum Beispiel dick und zuckerkrank. In anderen Ländern wie Großbritannien haben Hersteller nach einer solchen Steuer weniger Zucker in ihre Getränke getan. Der Staat nimmt so außerdem Geld ein."
+      },
+      {
+        "bereich": "aussen",
+        "schlagzeile": "Zum ersten Mal führt eine Frau die Vereinten Nationen",
+        "text": "Die Vereinten Nationen (UN) brauchen einen neuen Chef, denn die Amtszeit von Generalsekretär António Guterres endet. Doch die fünf mächtigsten Länder im UN-Sicherheitsrat – USA, Russland, China, Großbritannien und Frankreich – konnten sich nicht einigen. Deshalb soll ab Januar übergangsweise Catherine Pollard aus Guyana die UN leiten, zunächst für zwei Monate. Das gab es noch nie.",
+        "wichtig": "In den Vereinten Nationen arbeiten fast alle Länder der Welt zusammen, um Frieden zu sichern und Menschen in Not zu helfen. Dass sich die großen Mächte nicht einmal auf einen Chef einigen können, zeigt, wie zerstritten sie gerade sind."
+      }
+    ],
+    "zahl": {
+      "wert": "35 Cent",
+      "text": "So viel Zuckersteuer wird ab 2028 höchstens pro Liter auf besonders süße Getränke fällig."
+    },
+    "wort": {
+      "begriff": "Bundesrat",
+      "erklaerung": "Im Bundesrat sitzen Vertreter der Regierungen aller 16 Bundesländer. Über ihn reden die Länder bei Gesetzen des Bundes mit. Viele Gesetze, die der Bundestag beschließt, brauchen auch die Zustimmung des Bundesrats."
+    },
+    "frage": "Würdest du weniger Cola oder Limo trinken, wenn sie teurer wären? Findest du eine Zuckersteuer sinnvoll?",
+    "quellen": [
+      {
+        "titel": "Bundesrat: Rückblick auf die Plenarsitzung am 18. Dezember 2026",
+        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      },
+      {
+        "titel": "lokalo.de: Bundesrat beschließt Prüfung eines möglichen AfD-Verbots",
+        "url": "https://lokalo.de/artikel/441621/bundesrat-beschliesst-pruefung-eines-moeglichen-afd-verbots-zwoelf-bundeslaender-stimmen-dafuer/"
+      },
+      {
+        "titel": "Yahoo Finanzen/dpa: Bundesrat beschließt Stromsteuersenkung und Zuckersteuer",
+        "url": "https://de.finance.yahoo.com/nachrichten/bundesrat-beschlie%C3%9Ft-stromsteuersenkung-zuckersteuer-131238221.html"
+      },
+      {
+        "titel": "ZDFheute: Catherine Pollard wird kommissarische UN-Generalsekretärin",
+        "url": "https://www.zdfheute.de/politik/ausland/un-generalsekretaerin-kommissarisch-catherine-pollard-100.html"
+      }
+    ],
+    "quiz": [
+      {
+        "typ": "mc",
+        "frage": "Wer könnte in Deutschland eine Partei verbieten?",
+        "optionen": [
+          "Der Bundeskanzler",
+          "Das Bundesverfassungsgericht",
+          "Der Bundesrat"
+        ],
+        "richtig": 1,
+        "erklaerung": "Nur das Bundesverfassungsgericht kann eine Partei verbieten. Der Bundesrat hat nur eine Prüfung angestoßen."
+      },
+      {
+        "typ": "mc",
+        "frage": "Für welche Getränke gilt die Zuckersteuer NICHT?",
+        "optionen": [
+          "Säfte ohne zugesetzten Zucker",
+          "Cola",
+          "Limonade"
+        ],
+        "richtig": 0,
+        "erklaerung": "Reine Frucht- und Gemüsesäfte sowie Milch sind von der Zuckersteuer ausgenommen."
+      },
+      {
+        "typ": "mc",
+        "frage": "Wer soll ab Januar übergangsweise die Vereinten Nationen leiten?",
+        "optionen": [
+          "António Guterres",
+          "Donald Trump",
+          "Catherine Pollard"
+        ],
+        "richtig": 2,
+        "erklaerung": "Catherine Pollard aus Guyana soll die UN zunächst für zwei Monate leiten – als erste Frau."
+      },
+      {
+        "typ": "wf",
+        "frage": "Mit dem Beschluss des Bundesrats ist die AfD jetzt verboten.",
+        "richtig": false,
+        "erklaerung": "Nein – beschlossen wurde nur eine Prüfung. Ergebnisse soll es bis November 2027 geben."
+      },
+      {
+        "typ": "schaetzen",
+        "frage": "Wie viele Cent Zuckersteuer werden ab 2028 höchstens pro Liter fällig?",
+        "einheit": "Cent",
+        "richtig": 35,
+        "erklaerung": "Je nach Zuckergehalt sind es 25, 30 oder 35 Cent pro Liter."
+      }
+    ]
+  },
+  {
     "nr": 11,
     "datum": "2026-12-17",
     "themen": [

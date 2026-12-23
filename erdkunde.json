@@ -2,6 +2,66 @@
   "_hinweis": "Land der Woche: neueste Ausgabe zuerst. iso = ISO-3166-Zahlencode (wie in weltkarte.json), koord = [Längengrad, Breitengrad] der Hauptstadt.",
   "laender": [
     {
+      "nr": 11,
+      "datum": "2026-12-24",
+      "name": "Argentinien",
+      "iso": "032",
+      "flagge": "🇦🇷",
+      "hauptstadt": "Buenos Aires",
+      "koord": [
+        -58.3816,
+        -34.6037
+      ],
+      "entfernung_km": 11900,
+      "einleitung": "Argentinien liegt im Süden Südamerikas zwischen den Anden im Westen und dem Atlantik im Osten. Weil es auf der Südhalbkugel liegt, ist dort jetzt Sommer – an Weihnachten wird oft draußen gegrillt. Nachbarländer sind unter anderem Chile, Brasilien und Bolivien.",
+      "fakten": [
+        {
+          "label": "Einwohner",
+          "wert": "rund 46 Millionen",
+          "hinweis": "Etwa halb so viele wie in Deutschland."
+        },
+        {
+          "label": "Hauptstadt",
+          "wert": "Buenos Aires"
+        },
+        {
+          "label": "Landessprache",
+          "wert": "Spanisch"
+        },
+        {
+          "label": "Fläche",
+          "wert": "rund 2,8 Millionen km²",
+          "hinweis": "Fast achtmal so groß wie Deutschland – das achtgrößte Land der Welt."
+        },
+        {
+          "label": "Währung",
+          "wert": "Argentinischer Peso"
+        },
+        {
+          "label": "Höchster Berg",
+          "wert": "Aconcagua, 6.961 m",
+          "hinweis": "Der höchste Berg ganz Amerikas."
+        }
+      ],
+      "nice": [
+        {
+          "thema": "Kultur",
+          "titel": "Tango, Fußball und Mate",
+          "text": "Aus Buenos Aires stammt der Tango, ein berühmter Tanz. Fußball ist in Argentinien fast eine Religion: Das Land wurde dreimal Weltmeister, zuletzt 2022 mit Lionel Messi. Viele Argentinier trinken Mate, einen bitteren Kräutertee, aus einem Becher mit Metallstrohhalm – oft teilen ihn Freunde miteinander."
+        },
+        {
+          "thema": "Politik",
+          "titel": "Ein Präsident mit Kettensäge",
+          "text": "Seit Ende 2023 regiert Präsident Javier Milei. Im Wahlkampf trat er mit einer Kettensäge auf – als Zeichen dafür, dass er beim Staat viel kürzen will. Er hat viele Ausgaben gestrichen und Behörden geschlossen. Seine Anhänger loben, dass die Preise langsamer steigen, Kritiker sagen, viele Menschen seien dadurch ärmer geworden. 2027 wird wieder gewählt."
+        },
+        {
+          "thema": "Herausforderung",
+          "titel": "Wenn das Geld immer weniger wert ist",
+          "text": "Argentinien hat seit Jahrzehnten ein großes Problem mit der Inflation: Die Preise stiegen zeitweise so schnell, dass Geld innerhalb weniger Monate viel weniger wert war. Viele Menschen tauschten deshalb ihr Geld in US-Dollar. Inzwischen steigen die Preise langsamer, aber viele Familien haben weiterhin Geldsorgen."
+        }
+      ]
+    },
+    {
       "nr": 10,
       "datum": "2026-12-17",
       "name": "Norwegen",
