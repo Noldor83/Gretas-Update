@@ -1,5 +1,108 @@
 [
   {
+    "nr": 13,
+    "datum": "2026-12-31",
+    "themen": [
+      {
+        "bereich": "aussen",
+        "schlagzeile": "USA greifen Kuba an",
+        "text": "Am Montag haben die USA Ziele im Hafen von Kubas Hauptstadt Havanna angegriffen – eine Militäranlage und eine Werft. US-Präsident Donald Trump sagt, Kuba habe Drohnen und Raketen gebaut, die die USA bedrohen. Kuba bestreitet das und hat die diplomatischen Beziehungen zu den USA abgebrochen. UN-Generalsekretär Guterres sagt, der Angriff verstoße gegen das Völkerrecht. Der UN-Sicherheitsrat kam zu einer Dringlichkeitssitzung zusammen.",
+        "wichtig": "Kuba liegt nur rund 150 Kilometer vor der Küste der USA. Viele Länder, auch die EU, haben Angst, dass der Streit weiter eskaliert, und fordern Gespräche statt Waffen."
+      },
+      {
+        "bereich": "innen",
+        "schlagzeile": "Das ändert sich ab 1. Januar",
+        "text": "Mit dem neuen Jahr gelten neue Regeln: Der Mindestlohn steigt auf 14,60 Euro pro Stunde. Das Kindergeld steigt um 8 Euro auf 267 Euro im Monat. Strom wird etwas günstiger, weil die Stromsteuer fast ganz wegfällt. Dafür wird das Deutschlandticket für Bus und Bahn teurer: Es kostet jetzt 66,80 Euro im Monat statt 63 Euro.",
+        "wichtig": "Diese Änderungen spüren viele Familien direkt im Geldbeutel – manches wird günstiger, anderes teurer."
+      },
+      {
+        "bereich": "innen",
+        "schlagzeile": "Steinmeiers letzte Weihnachtsansprache",
+        "text": "Bundespräsident Frank-Walter Steinmeier hat an Heiligabend zum letzten Mal seine Weihnachtsansprache gehalten. Darin dankte er Menschen, die sich für andere einsetzen, zum Beispiel ehrenamtlich, in der Pflege oder in der Schule. Dankbarkeit sei das beste Mittel gegen Hass und Wut. Seine Amtszeit endet im März 2027 – als Nachfolgerin gilt Ilse Aigner von der CSU als wahrscheinlich.",
+        "wichtig": "Der Bundespräsident ist das Staatsoberhaupt Deutschlands. Er macht keine Gesetze, soll aber das Land zusammenhalten und mit seinen Reden Orientierung geben."
+      }
+    ],
+    "zahl": {
+      "wert": "267 Euro",
+      "text": "So viel Kindergeld gibt es ab Januar pro Kind und Monat – 8 Euro mehr als bisher."
+    },
+    "wort": {
+      "begriff": "Völkerrecht",
+      "erklaerung": "Das Völkerrecht sind Regeln, auf die sich die Länder der Welt geeinigt haben – zum Beispiel, dass kein Land ein anderes einfach angreifen darf. Viele dieser Regeln stehen in der Charta der Vereinten Nationen. Anders als bei Gesetzen in einem Land gibt es aber keine Weltpolizei, die sie immer durchsetzen kann."
+    },
+    "frage": "Welche Regeln sollten für alle Länder der Welt gelten – und wer sollte darauf achten, dass sie eingehalten werden?",
+    "quellen": [
+      {
+        "titel": "ZDFheute: Nach Angriff auf Kuba – Guterres wirft USA Völkerrechtsbruch vor",
+        "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
+      },
+      {
+        "titel": "WirtschaftsWoche: US-Angriff auf Kuba – UN-Sicherheitsrat tagt",
+        "url": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-un-sicherheitsrat-tagt-nach-militaerschlag/100280552.html"
+      },
+      {
+        "titel": "Verbraucherzentrale NRW: Das ändert sich im Jahr 2027",
+        "url": "https://www.verbraucherzentrale.nrw/aenderungen2027"
+      },
+      {
+        "titel": "Bundesrat: Rückblick auf die Plenarsitzung am 18. Dezember 2026",
+        "url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-node.html"
+      },
+      {
+        "titel": "ZDFheute: Steinmeiers Weihnachtsansprache",
+        "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
+      }
+    ],
+    "quiz": [
+      {
+        "typ": "mc",
+        "frage": "Welche Begründung nennt Donald Trump für den Angriff auf Kuba?",
+        "optionen": [
+          "Kuba habe die US-Botschaft besetzt",
+          "Kuba habe Drohnen und Raketen gebaut, die die USA bedrohen",
+          "Kuba wolle Florida erobern"
+        ],
+        "richtig": 1,
+        "erklaerung": "Trump sprach von einem Schlag gegen ein Drohnen- und Raketenprogramm. Kuba bestreitet das."
+      },
+      {
+        "typ": "mc",
+        "frage": "Wie viel kostet das Deutschlandticket ab Januar?",
+        "optionen": [
+          "49 Euro",
+          "63 Euro",
+          "66,80 Euro"
+        ],
+        "richtig": 2,
+        "erklaerung": "Der Preis steigt von 63 auf 66,80 Euro im Monat."
+      },
+      {
+        "typ": "mc",
+        "frage": "Wer ist das Staatsoberhaupt Deutschlands?",
+        "optionen": [
+          "Der Bundespräsident",
+          "Der Bundeskanzler",
+          "Die Bundestagspräsidentin"
+        ],
+        "richtig": 0,
+        "erklaerung": "Staatsoberhaupt ist der Bundespräsident – zurzeit noch Frank-Walter Steinmeier, bis März 2027."
+      },
+      {
+        "typ": "wf",
+        "frage": "Ab Januar wird Strom wegen der niedrigeren Stromsteuer etwas günstiger.",
+        "richtig": true,
+        "erklaerung": "Richtig – die Stromsteuer sinkt ab 1. Januar 2027 fast auf null, zunächst für ein Jahr."
+      },
+      {
+        "typ": "schaetzen",
+        "frage": "Wie viel Kindergeld gibt es ab Januar pro Kind und Monat?",
+        "einheit": "Euro",
+        "richtig": 267,
+        "erklaerung": "Es sind 267 Euro – 8 Euro mehr als bisher."
+      }
+    ]
+  },
+  {
     "nr": 12,
     "datum": "2026-12-24",
     "themen": [

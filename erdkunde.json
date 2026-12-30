@@ -2,6 +2,66 @@
   "_hinweis": "Land der Woche: neueste Ausgabe zuerst. iso = ISO-3166-Zahlencode (wie in weltkarte.json), koord = [Längengrad, Breitengrad] der Hauptstadt.",
   "laender": [
     {
+      "nr": 12,
+      "datum": "2026-12-31",
+      "name": "Kuba",
+      "iso": "192",
+      "flagge": "🇨🇺",
+      "hauptstadt": "Havanna",
+      "koord": [
+        -82.3666,
+        23.1136
+      ],
+      "entfernung_km": 8400,
+      "einleitung": "Kuba ist die größte Insel der Karibik. Sie liegt südlich von Florida (USA) zwischen dem Atlantik, dem Golf von Mexiko und dem Karibischen Meer. Kuba ist gerade in den Nachrichten, weil die USA das Land angegriffen haben.",
+      "fakten": [
+        {
+          "label": "Einwohner",
+          "wert": "knapp 10 Millionen",
+          "hinweis": "Etwas mehr als in Niedersachsen und Bremen zusammen – viele junge Menschen sind in den letzten Jahren ausgewandert."
+        },
+        {
+          "label": "Hauptstadt",
+          "wert": "Havanna"
+        },
+        {
+          "label": "Landessprache",
+          "wert": "Spanisch"
+        },
+        {
+          "label": "Fläche",
+          "wert": "rund 110.000 km²",
+          "hinweis": "Etwa ein Drittel so groß wie Deutschland."
+        },
+        {
+          "label": "Währung",
+          "wert": "Kubanischer Peso"
+        },
+        {
+          "label": "Abstand zu den USA",
+          "wert": "rund 150 km",
+          "hinweis": "So weit ist es von Kuba bis zur Südspitze Floridas."
+        }
+      ],
+      "nice": [
+        {
+          "thema": "Kultur",
+          "titel": "Musik und bunte Oldtimer",
+          "text": "Kuba ist berühmt für seine Musik, zum Beispiel Salsa und Son – in vielen Straßen wird getanzt. In Havanna fahren noch viele bunte amerikanische Autos aus den 1950er-Jahren herum, weil neue Autos lange kaum ins Land kamen. Der beliebteste Sport ist Baseball."
+        },
+        {
+          "thema": "Politik",
+          "titel": "Ein Land mit nur einer Partei",
+          "text": "Seit der Revolution 1959 wird Kuba von der Kommunistischen Partei regiert, andere Parteien sind nicht erlaubt. Lange war Fidel Castro an der Macht, heute ist Miguel Díaz-Canel Präsident. Wer die Regierung kritisiert, kann im Gefängnis landen. Mit den USA ist Kuba seit Jahrzehnten verfeindet – die USA verhängten schon 1962 ein Handelsverbot gegen die Insel."
+        },
+        {
+          "thema": "Herausforderung",
+          "titel": "Stromausfälle und leere Regale",
+          "text": "Kuba steckt in einer schweren Wirtschaftskrise. Oft fällt stundenlang der Strom aus, und in den Geschäften fehlen Lebensmittel und Medikamente. Viele Menschen haben das Land deshalb verlassen. Die Regierung macht vor allem das US-Handelsverbot verantwortlich, Kritiker auch die Planwirtschaft der Regierung."
+        }
+      ]
+    },
+    {
       "nr": 11,
       "datum": "2026-12-24",
       "name": "Argentinien",
